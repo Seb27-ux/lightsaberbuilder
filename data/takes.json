@@ -1,0 +1,275 @@
+{
+ "on1": {
+  "title": "Blue \u00b7 Ignition 1",
+  "at": 2.2708,
+  "until": 3.7384,
+  "loop": false,
+  "length": 1.4675
+ },
+ "off1": {
+  "title": "Blue \u00b7 Power down 1",
+  "at": 4.0727,
+  "until": 4.6217,
+  "loop": false,
+  "length": 0.549
+ },
+ "on2": {
+  "title": "Blue \u00b7 Ignition 2",
+  "at": 4.9384,
+  "until": 6.6363,
+  "loop": false,
+  "length": 1.6979
+ },
+ "off2": {
+  "title": "Blue \u00b7 Power down 2",
+  "at": 7.0081,
+  "until": 7.5623,
+  "loop": false,
+  "length": 0.5541
+ },
+ "on3": {
+  "title": "Green \u00b7 Ignition 3",
+  "at": 7.8754,
+  "until": 9.7265,
+  "loop": false,
+  "length": 1.8511
+ },
+ "off3": {
+  "title": "Green \u00b7 Power down 3",
+  "at": 10.0777,
+  "until": 10.6315,
+  "loop": false,
+  "length": 0.5537
+ },
+ "on4": {
+  "title": "Yellow \u00b7 Ignition 4",
+  "at": 10.9553,
+  "until": 12.7098,
+  "loop": false,
+  "length": 1.7545
+ },
+ "off4": {
+  "title": "Yellow \u00b7 Power down 4",
+  "at": 13.1728,
+  "until": 13.9155,
+  "loop": false,
+  "length": 0.7427
+ },
+ "on5": {
+  "title": "Red \u00b7 Ignition 5",
+  "at": 14.2489,
+  "until": 15.8528,
+  "loop": false,
+  "length": 1.6039
+ },
+ "off5": {
+  "title": "Red \u00b7 Power down 5",
+  "at": 16.2178,
+  "until": 16.764,
+  "loop": false,
+  "length": 0.5462
+ },
+ "on6": {
+  "title": "Red \u00b7 Ignition 6",
+  "at": 17.0847,
+  "until": 18.7533,
+  "loop": false,
+  "length": 1.6686
+ },
+ "off6": {
+  "title": "Red \u00b7 Power down 6",
+  "at": 19.0871,
+  "until": 19.6401,
+  "loop": false,
+  "length": 0.5531
+ },
+ "on7": {
+  "title": "Red \u00b7 Ignition 7",
+  "at": 19.9524,
+  "until": 21.2187,
+  "loop": false,
+  "length": 1.2663
+ },
+ "off7": {
+  "title": "Red \u00b7 Power down 7",
+  "at": 21.589,
+  "until": 22.6,
+  "loop": false,
+  "length": 1.011
+ },
+ "swing1": {
+  "title": "Blue \u00b7 Swing 1",
+  "at": 25.0327,
+  "until": 25.825,
+  "loop": false,
+  "length": 0.7923
+ },
+ "swing2": {
+  "title": "Green \u00b7 Swing 2",
+  "at": 26.1587,
+  "until": 26.6946,
+  "loop": false,
+  "length": 0.5359
+ },
+ "swing3": {
+  "title": "Green \u00b7 Swing 3",
+  "at": 27.028,
+  "until": 27.5144,
+  "loop": false,
+  "length": 0.4864
+ },
+ "swing4": {
+  "title": "Multiple \u00b7 Swing 4",
+  "at": 27.9161,
+  "until": 28.6948,
+  "loop": false,
+  "length": 0.7787
+ },
+ "swing5": {
+  "title": "Red \u00b7 Swing 5",
+  "at": 29.0302,
+  "until": 29.7557,
+  "loop": false,
+  "length": 0.7254
+ },
+ "swing6": {
+  "title": "Red \u00b7 Swing 6",
+  "at": 30.0978,
+  "until": 30.5652,
+  "loop": false,
+  "length": 0.4674
+ },
+ "swing7": {
+  "title": "Red \u00b7 Swing 7",
+  "at": 30.8979,
+  "until": 31.4326,
+  "loop": false,
+  "length": 0.5347
+ },
+ "hit1": {
+  "title": "Impact 1",
+  "at": 40.3388,
+  "until": 40.8384,
+  "loop": false,
+  "length": 0.4996
+ },
+ "hit2": {
+  "title": "Impact 2",
+  "at": 41.1727,
+  "until": 42.1317,
+  "loop": false,
+  "length": 0.9591
+ },
+ "hit3": {
+  "title": "Impact 3",
+  "at": 42.4767,
+  "until": 43.0776,
+  "loop": false,
+  "length": 0.6009
+ },
+ "throw": {
+  "title": "Throw",
+  "at": 33.9007,
+  "until": 37.6325,
+  "loop": false,
+  "length": 3.7319
+ },
+ "return": {
+  "title": "Throw return",
+  "at": 37.9393,
+  "until": 38.7678,
+  "loop": false,
+  "length": 0.8285
+ },
+ "deflect": {
+  "title": "Deflection",
+  "at": 39.1033,
+  "until": 39.985,
+  "loop": false,
+  "length": 0.8817
+ },
+ "idle1": {
+  "title": "Blue \u00b7 Idle 1",
+  "at": 49.0,
+  "until": 53.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "rise1": {
+  "title": "Blue \u00b7 Intense idle 1",
+  "at": 68.0,
+  "until": 72.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "idle2": {
+  "title": "Green \u00b7 Idle 2",
+  "at": 81.0,
+  "until": 85.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "rise2": {
+  "title": "Green \u00b7 Intense idle 2",
+  "at": 94.0,
+  "until": 98.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "idle3": {
+  "title": "Yellow \u00b7 Idle 3",
+  "at": 106.0,
+  "until": 110.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "rise3": {
+  "title": "Yellow \u00b7 Intense idle 3",
+  "at": 122.0,
+  "until": 126.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "idle4": {
+  "title": "Multiple \u00b7 Idle 4",
+  "at": 136.0,
+  "until": 140.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "rise4": {
+  "title": "Multiple \u00b7 Intense idle 4",
+  "at": 152.0,
+  "until": 156.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "idle5": {
+  "title": "Red \u00b7 Idle 5",
+  "at": 162.0,
+  "until": 166.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "rise5": {
+  "title": "Red \u00b7 Intense idle 5",
+  "at": 174.0,
+  "until": 178.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "idle6": {
+  "title": "Red \u00b7 Idle 6",
+  "at": 186.0,
+  "until": 190.75,
+  "loop": true,
+  "length": 4.5
+ },
+ "rise6": {
+  "title": "Red \u00b7 Intense idle 6",
+  "at": 203.0,
+  "until": 207.75,
+  "loop": true,
+  "length": 4.5
+ }
+}

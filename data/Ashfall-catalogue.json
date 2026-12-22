@@ -1,0 +1,1099 @@
+{
+  "schemaVersion": 1,
+  "project": "The Ashfall Workshop",
+  "purpose": "Planning data for a private local lightsaber builder. No executable, meshes or recordings included.",
+  "conventions": {
+    "sources": "Numbered references match the plan. Only the item names, KOTOR II context and archive history are sourced. All designs, specific combinations, workshop notes, story, model dimensions, statistics and trial effects are original proposals.",
+    "shellOrderFromBase": [
+      "pommel",
+      "grip",
+      "chamber",
+      "switch",
+      "neck",
+      "emitter"
+    ],
+    "geometry": "Y up. Millimetres in the data, metres in the scene. Joint at x=z=0. Seat each section at the cumulative length below it. Draw the insert inside the emitter housing.",
+    "requiredCore": [
+      "insert",
+      "lens",
+      "cell"
+    ],
+    "colour": "Select exactly one colour crystal by key. This setting is separate from the 30 parts.",
+    "powers": "An unordered list of zero to two distinct power IDs. Sort IDs before matching. Colours do not change handling.",
+    "metrics": "Expected values are test fixtures, not saved input. Recompute from selected IDs. centreBonusMm is a radius."
+  },
+  "shellParts": [
+    {
+      "id": "wayfinder",
+      "slot": "pommel",
+      "name": "Wayfinder Cap",
+      "origin": "Ashfall original",
+      "lengthMm": 21,
+      "weightG": 54,
+      "jointMm": 34,
+      "finish": "aged brass",
+      "shape": "domed cap, offset compass tick",
+      "lore": "Pilot Osa Renn filed a single nick into the rim. With her thumb on that nick she could find the switch in a dark cockpit."
+    },
+    {
+      "id": "ferry",
+      "slot": "pommel",
+      "name": "Ferry Disc",
+      "origin": "Ashfall original",
+      "lengthMm": 18,
+      "weightG": 34,
+      "jointMm": 34,
+      "finish": "satin alloy",
+      "shape": "flat cap, two fine grooves",
+      "lore": "The ferrymen paid for passage with these discs. A child on the last boat carried one all the way home in a closed fist."
+    },
+    {
+      "id": "mooring",
+      "slot": "pommel",
+      "name": "Mooring Weight",
+      "origin": "Ashfall original",
+      "lengthMm": 26,
+      "weightG": 84,
+      "jointMm": 34,
+      "finish": "blackened steel",
+      "shape": "flared foot, bronze retaining band",
+      "lore": "A bent pin from the last working gantry became this counterweight. A line of yellow dock paint survives under the band."
+    },
+    {
+      "id": "kiln",
+      "slot": "grip",
+      "name": "Kiln Wrap",
+      "origin": "Ashfall original",
+      "lengthMm": 96,
+      "weightG": 100,
+      "jointMm": 34,
+      "finish": "charcoal leather",
+      "shape": "diagonal overlapping bands",
+      "lore": "Tavi wrapped the first grip with a strip from her apron. One edge still carries the pale dust of the ash moons."
+    },
+    {
+      "id": "flight",
+      "slot": "grip",
+      "name": "Flight Braid",
+      "origin": "Ashfall original",
+      "lengthMm": 91,
+      "weightG": 86,
+      "jointMm": 34,
+      "finish": "woven cord",
+      "shape": "crossed shallow ridges",
+      "lore": "Two colours of signal cord run the length of the grip. Osa wove the brighter strand on the side she could see by starlight."
+    },
+    {
+      "id": "signal",
+      "slot": "grip",
+      "name": "Signal Ribs",
+      "origin": "Ashfall original",
+      "lengthMm": 100,
+      "weightG": 120,
+      "jointMm": 34,
+      "finish": "black rubber",
+      "shape": "six raised longitudinal rails",
+      "lore": "The radio crew cut these rails from an old receiver case. Between the last two, someone scratched the call sign of a missing ship."
+    },
+    {
+      "id": "lantern",
+      "slot": "chamber",
+      "name": "Lantern Cage",
+      "origin": "Ashfall original",
+      "lengthMm": 45,
+      "weightG": 62,
+      "jointMm": 34,
+      "finish": "burnished bronze",
+      "shape": "three bars over a lit window",
+      "lore": "Each of the three bars bears the name of a ferry. The space where a fourth bar might go is just wide enough to read the ring inside."
+    },
+    {
+      "id": "survey",
+      "slot": "chamber",
+      "name": "Survey Glass",
+      "origin": "Ashfall original",
+      "lengthMm": 45,
+      "weightG": 50,
+      "jointMm": 34,
+      "finish": "smoked glass",
+      "shape": "clear band with two end rings",
+      "lore": "Surveyors marked a line across this lens to fix the horizon in a storm. It now runs straight through the crystal’s heart."
+    },
+    {
+      "id": "shutter",
+      "slot": "chamber",
+      "name": "Shutter Drum",
+      "origin": "Ashfall original",
+      "lengthMm": 45,
+      "weightG": 74,
+      "jointMm": 34,
+      "finish": "gunmetal",
+      "shape": "closed drum, narrow sight slit",
+      "lore": "A night crossing could turn on a single stray light. This drum left the pilot a slit no wider than a thread."
+    },
+    {
+      "id": "bridge",
+      "slot": "switch",
+      "name": "Bridge Key",
+      "origin": "Ashfall original",
+      "lengthMm": 36,
+      "weightG": 35,
+      "jointMm": 34,
+      "finish": "red enamel",
+      "shape": "long raised brass plate, red stud",
+      "lore": "The red enamel came from the bridge of the lead ferry. Under it, the old command still reads OPEN BOTH DOORS."
+    },
+    {
+      "id": "flush",
+      "slot": "switch",
+      "name": "Flush Stud",
+      "origin": "Ashfall original",
+      "lengthMm": 32,
+      "weightG": 31,
+      "jointMm": 34,
+      "finish": "satin alloy",
+      "shape": "inset round button",
+      "lore": "A torn glove once caught on a switch at the worst possible time. Tavi set the next button below the surface."
+    },
+    {
+      "id": "tide",
+      "slot": "switch",
+      "name": "Tide Lever",
+      "origin": "Ashfall original",
+      "lengthMm": 39,
+      "weightG": 40,
+      "jointMm": 34,
+      "finish": "aged brass",
+      "shape": "offset rocker with two rivets",
+      "lore": "The floodgates are dry now. Their little brass levers live on wherever the exiles carried a toolbox."
+    },
+    {
+      "id": "split",
+      "slot": "neck",
+      "name": "Split Collar",
+      "origin": "Ashfall original",
+      "lengthMm": 30,
+      "weightG": 39,
+      "jointMm": 34,
+      "finish": "brass and steel",
+      "shape": "paired bands with a fine seam",
+      "lore": "Two apprentices made a half each before boarding different ships. The seam closes so neatly that only a nail can find it."
+    },
+    {
+      "id": "reed",
+      "slot": "neck",
+      "name": "Reed Neck",
+      "origin": "Ashfall original",
+      "lengthMm": 33,
+      "weightG": 32,
+      "jointMm": 34,
+      "finish": "copper",
+      "shape": "narrow stem with a stepped shoulder",
+      "lore": "The copper came from a ship’s speaking tube. Osa said she could still hear the engine room when she held it to her ear."
+    },
+    {
+      "id": "blast",
+      "slot": "neck",
+      "name": "Blast Collar",
+      "origin": "Ashfall original",
+      "lengthMm": 25,
+      "weightG": 48,
+      "jointMm": 34,
+      "finish": "gunmetal",
+      "shape": "thick shoulders, three vent marks",
+      "lore": "A blast door held long enough for the last crew to cross the lock. This piece came from its hinge."
+    },
+    {
+      "id": "emitter-ashfall-03",
+      "slot": "emitter",
+      "name": "Ashfall Crown Emitter",
+      "origin": "Ashfall original",
+      "lengthMm": 42,
+      "weightG": 85,
+      "jointMm": 34,
+      "finish": "blackened steel and brass",
+      "shape": "scalloped crown, three deep marks and a reversed fourth",
+      "lore": "The exiles cut a tally for each ferry that cleared the ash. The fourth cut is shallower and faces the other way."
+    },
+    {
+      "id": "pilot",
+      "slot": "emitter",
+      "name": "Pilot Lip",
+      "origin": "Ashfall original",
+      "lengthMm": 35,
+      "weightG": 57,
+      "jointMm": 34,
+      "finish": "satin alloy",
+      "shape": "low flared rim, single copper lip",
+      "lore": "Osa ground down the rim so the hilt would slide into a narrow map case. The old case went to her apprentice."
+    },
+    {
+      "id": "bastion",
+      "slot": "emitter",
+      "name": "Dock Bastion",
+      "origin": "Ashfall original",
+      "lengthMm": 46,
+      "weightG": 100,
+      "jointMm": 34,
+      "finish": "blackened steel",
+      "shape": "heavy square fins around a round mouth",
+      "lore": "The armoured rim carries two small dents. They fit the jaws of the vice left bolted to the empty landing stage."
+    },
+    {
+      "id": "spire",
+      "slot": "emitter",
+      "name": "Sundial Shroud",
+      "origin": "Ashfall original",
+      "lengthMm": 49,
+      "weightG": 82,
+      "jointMm": 34,
+      "finish": "silver and gold",
+      "shape": "Sundial Shroud",
+      "lore": "A high swept lip guards the focusing aperture. The sun catches a line of gold inside the cut."
+    },
+    {
+      "id": "meridian",
+      "slot": "neck",
+      "name": "Meridian Collar",
+      "origin": "Ashfall original",
+      "lengthMm": 30,
+      "weightG": 36,
+      "jointMm": 34,
+      "finish": "silver and gold",
+      "shape": "Meridian Collar",
+      "lore": "A pair of slim brass races carries current across the joint. Each mark records a journey beyond the ash belt."
+    },
+    {
+      "id": "chime",
+      "slot": "switch",
+      "name": "Chime Switch",
+      "origin": "Ashfall original",
+      "lengthMm": 38,
+      "weightG": 54,
+      "jointMm": 34,
+      "finish": "silver and gold",
+      "shape": "Chime Switch",
+      "lore": "A recessed ruby contact sits inside a knurled brass bezel. A strip of copper links it to the collar."
+    },
+    {
+      "id": "vesper",
+      "slot": "chamber",
+      "name": "Vesper Chamber",
+      "origin": "Ashfall original",
+      "lengthMm": 45,
+      "weightG": 64,
+      "jointMm": 34,
+      "finish": "silver and gold",
+      "shape": "Vesper Chamber",
+      "lore": "A stack of bronze shutters shelters the crystal. A second window lets the keeper check the facets."
+    },
+    {
+      "id": "arcade",
+      "slot": "grip",
+      "name": "Arcade Grip",
+      "origin": "Ashfall original",
+      "lengthMm": 94,
+      "weightG": 118,
+      "jointMm": 34,
+      "finish": "silver and gold",
+      "shape": "Arcade Grip",
+      "lore": "Bright ovals set into a dark sleeve recall the ruined arches on the moon. Four gilt rails hold the sleeve fast."
+    },
+    {
+      "id": "nadir",
+      "slot": "pommel",
+      "name": "Nadir Wheel",
+      "origin": "Ashfall original",
+      "lengthMm": 20,
+      "weightG": 43,
+      "jointMm": 34,
+      "finish": "silver and gold",
+      "shape": "Nadir Wheel",
+      "lore": "A steel flywheel lined with black vents and a gold foot, balanced for a one-handed grip."
+    }
+  ],
+  "coreParts": [
+    {
+      "id": "deflection",
+      "slot": "insert",
+      "name": "Deflection Emitter",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Improves blaster bolt deflection.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 8,
+        "recoveryMs": 0
+      },
+      "workshopNote": "Osa used the broad guide trace to teach new hands where to start a cut."
+    },
+    {
+      "id": "fencing",
+      "slot": "insert",
+      "name": "Fencing Emitter",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Gains damage and defence at a cost to bolt deflection.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 0,
+        "recoveryMs": -18
+      },
+      "workshopNote": "Two short return strokes left a neat pair of scars on Tavi’s practice block."
+    },
+    {
+      "id": "disrupting",
+      "slot": "insert",
+      "name": "Disrupting Emitter",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Can slow an opponent at a cost to defence.",
+      "ashfallEffect": {
+        "reachMm": 50,
+        "centreBonusMm": 0,
+        "recoveryMs": 0
+      },
+      "workshopNote": "The port crew marked its extra reach on the deck in yellow chalk."
+    },
+    {
+      "id": "adegan",
+      "slot": "lens",
+      "name": "Adegan Lens",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds energy damage.",
+      "ashfallEffect": {
+        "reachMm": 30,
+        "centreBonusMm": 3,
+        "recoveryMs": 0
+      },
+      "workshopNote": "A small chip in the rim lines up with the notch on the calibration ring."
+    },
+    {
+      "id": "beam",
+      "slot": "lens",
+      "name": "Beam Gem Lens",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds energy damage and improves critical threat range.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 5,
+        "recoveryMs": -10
+      },
+      "workshopNote": "A sharp reflection lifts off the practice plate just before the next stroke."
+    },
+    {
+      "id": "pontite",
+      "slot": "lens",
+      "name": "Pontite Lens",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Raises attack and energy damage.",
+      "ashfallEffect": {
+        "reachMm": 80,
+        "centreBonusMm": 0,
+        "recoveryMs": 10
+      },
+      "workshopNote": "Osa kept this lens in a padded compass case for jobs across the lock."
+    },
+    {
+      "id": "diatium",
+      "slot": "cell",
+      "name": "Diatium Energy Cell",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds energy damage.",
+      "ashfallEffect": {
+        "reachMm": 40,
+        "centreBonusMm": 0,
+        "recoveryMs": 0
+      },
+      "workshopNote": "The cell in the bench drawer bears the same inspection stamp as the ferry lamps."
+    },
+    {
+      "id": "discharge",
+      "slot": "cell",
+      "name": "Discharge Energy Cell",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds damage on critical hits.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 0,
+        "recoveryMs": -20
+      },
+      "workshopNote": "An apprentice marked the quicker return with two beats on a tin cup."
+    },
+    {
+      "id": "ion",
+      "slot": "cell",
+      "name": "Ion Energy Cell",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds ion damage against droids and a critical-hit bonus.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 10,
+        "recoveryMs": 0
+      },
+      "workshopNote": "The maintenance crew liked the clear line this cell left on a test plate."
+    },
+    {
+      "id": "rubat",
+      "slot": "power",
+      "name": "Rubat",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Improves attack and damage.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 4,
+        "recoveryMs": 0
+      },
+      "workshopNote": "The stone sat in a bag of washers until someone heard the bag sing at ignition."
+    },
+    {
+      "id": "upari",
+      "slot": "power",
+      "name": "Upari",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Raises attack and energy damage.",
+      "ashfallEffect": {
+        "reachMm": 30,
+        "centreBonusMm": 0,
+        "recoveryMs": 0
+      },
+      "workshopNote": "The last owner drew a longer blade in the margin of the parts ledger."
+    },
+    {
+      "id": "kasha",
+      "slot": "power",
+      "name": "Kasha",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Improves attack and Wisdom.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 0,
+        "recoveryMs": -10
+      },
+      "workshopNote": "Tavi fitted this stone for a student who always began the next stroke too soon."
+    }
+  ],
+  "colourCrystals": {
+    "blue": "#57B9FF",
+    "green": "#5BE390",
+    "yellow": "#FFD557",
+    "red": "#FF534C",
+    "violet": "#B591FF"
+  },
+  "story": {
+    "title": "The Fourth Mark",
+    "origin": "Original Ashfall fiction",
+    "period": "An unnamed foundry on the ash moons, shortly after the Jedi Civil War in the Legends setting.",
+    "premise": "Three ferries carried the exiles through the ash. The departure book lists all three. The crown that came back to the workshop bears four cuts.",
+    "characters": [
+      {
+        "name": "Tavi Senn",
+        "role": "The smith who stayed behind to seal the furnace gates."
+      },
+      {
+        "name": "Osa Renn",
+        "role": "The pilot who kept a place for the smiths on the return run."
+      }
+    ],
+    "beats": [
+      {
+        "event": "inspectCrown",
+        "text": "Three deep cuts run towards the blade. The small one points back towards your hand."
+      },
+      {
+        "event": "igniteStarter",
+        "text": "Light catches a line scratched inside the Lantern Cage. “Keep the lower berth clear.”"
+      },
+      {
+        "event": "clearTrialWithStarter",
+        "text": "Osa’s flight log opens. “I turned back when the gates went dark. Tavi was sitting on her toolbox, furious that I was late.”"
+      },
+      {
+        "event": "saveNamedStarter",
+        "text": "Tavi cut the fourth mark for the ship that came back. She left the line below it for the next keeper."
+      }
+    ],
+    "rule": "Start or resume the guided build using its exact part IDs and colour. Each step unlocks the next permanently in this local profile. Other builds can train freely. A trial clear requires all three seals in one run, with no centre-score requirement."
+  },
+  "presets": [
+    {
+      "id": "home",
+      "name": "The Fourth Mark",
+      "colour": "blue",
+      "shell": {
+        "pommel": "wayfinder",
+        "grip": "kiln",
+        "chamber": "lantern",
+        "switch": "bridge",
+        "neck": "split",
+        "emitter": "emitter-ashfall-03"
+      },
+      "core": {
+        "insert": "deflection",
+        "lens": "adegan",
+        "cell": "diatium",
+        "powers": [
+          "rubat"
+        ]
+      },
+      "designNote": "Start with a brass crown, a visible crystal and a generous centre band. Follow the four marks in the logbook.",
+      "expected": {
+        "lengthMm": 270,
+        "massG": 375,
+        "reachMm": 870,
+        "centreBonusMm": 35,
+        "recoveryMs": 250
+      }
+    },
+    {
+      "id": "solstice",
+      "name": "The Solstice",
+      "colour": "yellow",
+      "shell": {
+        "emitter": "spire",
+        "neck": "meridian",
+        "switch": "chime",
+        "chamber": "vesper",
+        "grip": "arcade",
+        "pommel": "nadir"
+      },
+      "core": {
+        "insert": "fencing",
+        "cell": "ion",
+        "lens": "pontite",
+        "kyber": "twin",
+        "powers": [
+          "upari"
+        ]
+      }
+    },
+    {
+      "id": "revan",
+      "name": "Second Oath",
+      "colour": "violet",
+      "shell": {
+        "pommel": "wayfinder",
+        "grip": "kiln",
+        "chamber": "shutter",
+        "switch": "flush",
+        "neck": "split",
+        "emitter": "emitter-ashfall-03"
+      },
+      "core": {
+        "insert": "fencing",
+        "lens": "beam",
+        "cell": "diatium",
+        "powers": [
+          "rubat",
+          "kasha"
+        ]
+      },
+      "designNote": "Save a violet version, then a red one. Keep the same split collar and compare the identical handling under a different light.",
+      "expected": {
+        "lengthMm": 266,
+        "massG": 383,
+        "reachMm": 840,
+        "centreBonusMm": 29,
+        "recoveryMs": 215
+      }
+    },
+    {
+      "id": "bastila",
+      "name": "Still Current",
+      "colour": "yellow",
+      "shell": {
+        "pommel": "ferry",
+        "grip": "flight",
+        "chamber": "survey",
+        "switch": "flush",
+        "neck": "reed",
+        "emitter": "pilot"
+      },
+      "core": {
+        "insert": "deflection",
+        "lens": "beam",
+        "cell": "ion",
+        "powers": [
+          "rubat"
+        ]
+      },
+      "designNote": "Use one yellow blade for this study. The wide scoring band rewards steady timing. Aim for three centre cuts before chasing speed.",
+      "expected": {
+        "lengthMm": 254,
+        "massG": 290,
+        "reachMm": 800,
+        "centreBonusMm": 47,
+        "recoveryMs": 206
+      }
+    },
+    {
+      "id": "malak",
+      "name": "Severance",
+      "colour": "red",
+      "shell": {
+        "pommel": "mooring",
+        "grip": "signal",
+        "chamber": "shutter",
+        "switch": "tide",
+        "neck": "blast",
+        "emitter": "bastion"
+      },
+      "core": {
+        "insert": "disrupting",
+        "lens": "pontite",
+        "cell": "diatium",
+        "powers": [
+          "upari"
+        ]
+      },
+      "designNote": "Commit to a long first cut. Let the heavy hilt recover before turning back. Compare it with Still Current on the same seals.",
+      "expected": {
+        "lengthMm": 281,
+        "massG": 466,
+        "reachMm": 1000,
+        "centreBonusMm": 20,
+        "recoveryMs": 296
+      }
+    },
+    {
+      "id": "obi",
+      "name": "Third Watch",
+      "colour": "blue",
+      "shell": {
+        "pommel": "wayfinder",
+        "grip": "kiln",
+        "chamber": "lantern",
+        "switch": "bridge",
+        "neck": "reed",
+        "emitter": "pilot"
+      },
+      "core": {
+        "insert": "deflection",
+        "lens": "adegan",
+        "cell": "ion",
+        "powers": [
+          "kasha"
+        ]
+      },
+      "designNote": "Pair the slim copper neck with a blue blade. Keep the neck when you move to Luke’s study and look at what else changes.",
+      "expected": {
+        "lengthMm": 266,
+        "massG": 340,
+        "reachMm": 830,
+        "centreBonusMm": 41,
+        "recoveryMs": 226
+      }
+    },
+    {
+      "id": "vader",
+      "name": "Black Threshold",
+      "colour": "red",
+      "shell": {
+        "pommel": "mooring",
+        "grip": "signal",
+        "chamber": "shutter",
+        "switch": "bridge",
+        "neck": "blast",
+        "emitter": "bastion"
+      },
+      "core": {
+        "insert": "fencing",
+        "lens": "adegan",
+        "cell": "discharge",
+        "powers": [
+          "kasha"
+        ]
+      },
+      "designNote": "The dark rails and heavy collar make this look slow. Fit a quick cell and compare its return time with Severance.",
+      "expected": {
+        "lengthMm": 278,
+        "massG": 461,
+        "reachMm": 830,
+        "centreBonusMm": 23,
+        "recoveryMs": 236
+      }
+    },
+    {
+      "id": "luke",
+      "name": "New Hand",
+      "colour": "green",
+      "shell": {
+        "pommel": "ferry",
+        "grip": "kiln",
+        "chamber": "survey",
+        "switch": "flush",
+        "neck": "reed",
+        "emitter": "pilot"
+      },
+      "core": {
+        "insert": "fencing",
+        "lens": "beam",
+        "cell": "diatium",
+        "powers": [
+          "upari"
+        ]
+      },
+      "designNote": "Keep Third Watch’s neck and emitter. Swap the pommel, open the chamber and let the green blade light the grip.",
+      "expected": {
+        "lengthMm": 259,
+        "massG": 304,
+        "reachMm": 870,
+        "centreBonusMm": 25,
+        "recoveryMs": 194
+      }
+    }
+  ],
+  "archive": [
+    {
+      "character": "Revan",
+      "collection": "Old Republic / Legends",
+      "sources": [
+        "05",
+        "06",
+        "16"
+      ],
+      "lore": "Revan defied the Jedi Council to fight the Mandalorians, then returned to the Republic as a Sith Lord. After Malak’s betrayal, the Jedi gave Revan a new identity. The first Knights of the Old Republic lets the player decide what to do with that second life.",
+      "presetId": "revan"
+    },
+    {
+      "character": "Bastila Shan",
+      "collection": "Old Republic / Legends",
+      "sources": [
+        "05",
+        "07",
+        "17"
+      ],
+      "lore": "Bastila’s battle meditation could change the fortunes of a fleet. At the Star Forge, who held her allegiance mattered as much as who held the bridge. Her story gives the workshop a reason to value the pause between strokes.",
+      "presetId": "bastila"
+    },
+    {
+      "character": "Darth Malak",
+      "collection": "Old Republic / Legends",
+      "sources": [
+        "05",
+        "06"
+      ],
+      "lore": "Malak fought beside Revan in the Mandalorian Wars and became Revan’s Sith apprentice. He turned on his master and took command. In the history kept by the Old Republic, the war ended with Malak’s defeat and the destruction of the Star Forge.",
+      "presetId": "malak"
+    },
+    {
+      "character": "Obi-Wan Kenobi",
+      "collection": "Film era / Canon",
+      "sources": [
+        "08"
+      ],
+      "lore": "Obi-Wan’s first blue saber followed Qui-Gon’s example. After losing it on Naboo he built a similar second one. As a Jedi Master he made a third, the weapon he carried when he faced Vader aboard the Death Star.",
+      "presetId": "obi"
+    },
+    {
+      "character": "Darth Vader",
+      "collection": "Film era / Canon",
+      "sources": [
+        "09"
+      ],
+      "lore": "For a short time after taking the name Darth Vader, Anakin still carried the blue blade of his Jedi years. He lost it on Mustafar. The crimson saber that followed marked a change the name alone had not made visible.",
+      "presetId": "vader"
+    },
+    {
+      "character": "Luke Skywalker",
+      "collection": "Film era / Canon",
+      "sources": [
+        "10"
+      ],
+      "lore": "Luke lost his father’s lightsaber at Cloud City. He built a green-bladed replacement whose hilt recalled Obi-Wan’s. Later he handed that weapon to Vader, placing his trust in the father he still believed was there.",
+      "presetId": "luke"
+    }
+  ],
+  "trial": {
+    "name": "The Ferry Lock",
+    "durationSec": 30,
+    "targetCount": 3,
+    "targetRadiusMm": 100,
+    "scorePerSeal": 100,
+    "centreBonus": 25,
+    "centreRule": "Closest distance from centre to the finite stroke segment must be within centreBonusMm. The stroke must cross the plate with two distinct boundary intersections.",
+    "hitRule": "One seal at a time, one hit per stroke. Clip straight strokes to reachMm on a fixed orthographic plane. Ignore new strokes until recoveryMs after any valid stroke finishes. Stop at three seals or time out.",
+    "baseReachMm": 800,
+    "baseCentreBonusMm": 20,
+    "recoveryRule": "100 + round(0.4 * massG) + sum of equipped recoveryMs modifiers",
+    "massRule": "Sum all six shell weights, which include installed cores. Internal choices add no further weight or length.",
+    "rangeRule": "Add reachMm and centreBonusMm modifiers to the respective bases. Colour is cosmetic."
+  },
+  "sources": {
+    "01": {
+      "title": "StarWars.com  /  Inside Intel",
+      "url": "https://www.starwars.com/news/star-wars-inside-intel-lightsabers",
+      "use": "How a lightsaber works, including kyber, power, alignment, controls and emitter."
+    },
+    "02": {
+      "title": "KOTOR II  /  The Sith Lords manual",
+      "url": "https://cdn.akamai.steamstatic.com/steam/apps/208580/manuals/KOTORII_Manual.pdf#page=16",
+      "use": "The six upgrade sockets in “Upgrading Weapons/Armor”."
+    },
+    "03": {
+      "title": "GameBanshee  /  Lightsaber Upgrade Guide",
+      "url": "https://www.gamebanshee.com/starwarskotorii/saberupgradeguide.php",
+      "use": "KOTOR II item names and original game effects. Secondary reference."
+    },
+    "04": {
+      "title": "StarWars.com  /  The Expanded Universe",
+      "url": "https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page",
+      "use": "Why these Old Republic stories carry the Legends label."
+    },
+    "05": {
+      "title": "The Old Republic  /  Galactic History",
+      "url": "https://www.swtor.com/galactic-history/",
+      "use": "The Mandalorian Wars and the Jedi Civil War, including the fate of the Star Forge."
+    },
+    "06": {
+      "title": "StarWars.com  /  Revan",
+      "url": "https://www.starwars.com/news/from-a-certain-point-of-view-whos-the-best-star-wars-games-character",
+      "use": "The choices in Knights of the Old Republic and the break between Revan and Malak."
+    },
+    "07": {
+      "title": "StrategyWiki  /  Command Center",
+      "url": "https://strategywiki.org/wiki/Star_Wars:_Knights_of_the_Old_Republic/Command_Center",
+      "use": "KOTOR dialogue about Bastila and battle meditation. Contains spoilers."
+    },
+    "08": {
+      "title": "StarWars.com  /  Obi-Wan Kenobi",
+      "url": "https://www.starwars.com/databank/obi-wan-kenobis-lightsabers",
+      "use": "The three blue sabers and the loss on Naboo."
+    },
+    "09": {
+      "title": "StarWars.com  /  Darth Vader",
+      "url": "https://www.starwars.com/databank/darth-vaders-lightsaber",
+      "use": "Anakin’s blue blade and Vader’s crimson replacement."
+    },
+    "10": {
+      "title": "StarWars.com  /  Luke Skywalker",
+      "url": "https://www.starwars.com/databank/luke-skywalkers-lightsaber",
+      "use": "The green blade and its connection to Obi-Wan’s hilt."
+    },
+    "11": {
+      "title": "Vite  /  Server options",
+      "url": "https://vite.dev/config/server-options",
+      "use": "Local binding, fixed port and strictPort."
+    },
+    "12": {
+      "title": "MDN  /  Window.localStorage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+      "use": "Origin-specific browser saves and failure cases."
+    },
+    "13": {
+      "title": "React Three Fiber  /  Installation",
+      "url": "https://r3f.docs.pmnd.rs/getting-started/installation",
+      "use": "Pairing React and the renderer."
+    },
+    "14": {
+      "title": "three-pinata  /  API",
+      "url": "https://github.com/dgreenheck/three-pinata",
+      "use": "World-space cutting planes and watertight meshes."
+    },
+    "15": {
+      "title": "React Three Rapier  /  README",
+      "url": "https://github.com/pmndrs/react-three-rapier",
+      "use": "Physics, body lifetimes and compatible versions."
+    },
+    "16": {
+      "title": "StarWars.com  /  Revan colour study",
+      "url": "https://www.starwars.com/news/darth-revan-force-fx-elite-lightsaber",
+      "use": "Purple and red on a collectible, used as a design reference."
+    },
+    "17": {
+      "title": "Galactic Figures  /  Bastila Shan",
+      "url": "https://galacticfigures.com/figureDetails.aspx?id=2297",
+      "use": "Yellow double blade on a collectible, used as a design reference."
+    },
+    "18": {
+      "title": "Vite  /  Preview options",
+      "url": "https://vite.dev/config/preview-options",
+      "use": "Host and strict port settings for the local preview."
+    }
+  },
+  "internals": [
+    {
+      "id": "spirecut",
+      "name": "Kyber · Shard",
+      "slot": "kyber",
+      "lengthMm": 24,
+      "diameter": 15,
+      "workshopNote": "An unpolished double point, its broken facets carrying the colour of the blade."
+    },
+    {
+      "id": "twin",
+      "name": "Kyber · Twin",
+      "slot": "kyber",
+      "lengthMm": 24,
+      "diameter": 15,
+      "workshopNote": "Two intergrown spires share a single root. The exiles found this formation beneath the old forge."
+    },
+    {
+      "id": "starcut",
+      "name": "Kyber · Star",
+      "slot": "kyber",
+      "lengthMm": 24,
+      "diameter": 15,
+      "workshopNote": "A keeper ground the faces into a twelve-sided star, leaving a seam of raw stone through the middle."
+    },
+    {
+      "id": "adegan",
+      "slot": "lens",
+      "name": "Adegan Lens",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds energy damage.",
+      "ashfallEffect": {
+        "reachMm": 30,
+        "centreBonusMm": 3,
+        "recoveryMs": 0
+      },
+      "workshopNote": "A small chip in the rim lines up with the notch on the calibration ring.",
+      "lengthMm": 13,
+      "diameter": 21
+    },
+    {
+      "id": "beam",
+      "slot": "lens",
+      "name": "Beam Gem Lens",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds energy damage and improves critical threat range.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 5,
+        "recoveryMs": -10
+      },
+      "workshopNote": "A sharp reflection lifts off the practice plate just before the next stroke.",
+      "lengthMm": 13,
+      "diameter": 21
+    },
+    {
+      "id": "pontite",
+      "slot": "lens",
+      "name": "Pontite Lens",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Raises attack and energy damage.",
+      "ashfallEffect": {
+        "reachMm": 80,
+        "centreBonusMm": 0,
+        "recoveryMs": 10
+      },
+      "workshopNote": "Osa kept this lens in a padded compass case for jobs across the lock.",
+      "lengthMm": 13,
+      "diameter": 21
+    },
+    {
+      "id": "diatium",
+      "slot": "cell",
+      "name": "Diatium Energy Cell",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds energy damage.",
+      "ashfallEffect": {
+        "reachMm": 40,
+        "centreBonusMm": 0,
+        "recoveryMs": 0
+      },
+      "workshopNote": "The cell in the bench drawer bears the same inspection stamp as the ferry lamps.",
+      "lengthMm": 61,
+      "diameter": 22
+    },
+    {
+      "id": "discharge",
+      "slot": "cell",
+      "name": "Discharge Energy Cell",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds damage on critical hits.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 0,
+        "recoveryMs": -20
+      },
+      "workshopNote": "An apprentice marked the quicker return with two beats on a tin cup.",
+      "lengthMm": 61,
+      "diameter": 22
+    },
+    {
+      "id": "ion",
+      "slot": "cell",
+      "name": "Ion Energy Cell",
+      "origin": "Legends / KOTOR II",
+      "sources": [
+        "02",
+        "03"
+      ],
+      "gameContext": "Adds ion damage against droids and a critical-hit bonus.",
+      "ashfallEffect": {
+        "reachMm": 0,
+        "centreBonusMm": 10,
+        "recoveryMs": 0
+      },
+      "workshopNote": "The maintenance crew liked the clear line this cell left on a test plate.",
+      "lengthMm": 61,
+      "diameter": 22
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Tooling and local settings
+/node_modules/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+/.npm-cache/
+*.log
+
+# Recreated by rebuild.py and npm run check
+/models/*.npz
+/library.glb
+/bundle.js
+/clearance.cjs
+/Ashfall-Forms.html
+
+# Personal build exports and local playtest files
+*.ashfall.json
+/test-results/
+/playwright-report/

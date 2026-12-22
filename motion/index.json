@@ -1,0 +1,58 @@
+{
+ "diagonal": {
+  "id": "diagonal",
+  "title": "Diagonal cut",
+  "sub": "Zornhau",
+  "duration": 0.8,
+  "contact": 0.435,
+  "frames": 97
+ },
+ "reverse": {
+  "id": "reverse",
+  "title": "Backhand cut",
+  "sub": "Reverse diagonal",
+  "duration": 0.7333333333333333,
+  "contact": 0.435,
+  "frames": 89
+ },
+ "overhead": {
+  "id": "overhead",
+  "title": "Overhead cut",
+  "sub": "Stepping men",
+  "duration": 0.9166666666666666,
+  "contact": 0.435,
+  "frames": 111
+ },
+ "rising": {
+  "id": "rising",
+  "title": "Rising cut",
+  "sub": "Low to high",
+  "duration": 0.7666666666666667,
+  "contact": 0.435,
+  "frames": 93
+ },
+ "sweep": {
+  "id": "sweep",
+  "title": "Cross cut",
+  "sub": "Horizontal",
+  "duration": 0.7,
+  "contact": 0.435,
+  "frames": 85
+ },
+ "thrust": {
+  "id": "thrust",
+  "title": "Thrust",
+  "sub": "Step and recover",
+  "duration": 0.8333333333333334,
+  "contact": 0.435,
+  "frames": 101
+ },
+ "riposte": {
+  "id": "riposte",
+  "title": "Riposte",
+  "sub": "Parry and return",
+  "duration": 0.65,
+  "contact": 0.435,
+  "frames": 79
+ }
+}

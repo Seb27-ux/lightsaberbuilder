@@ -1,0 +1,18 @@
+{
+  "name": "lightsaberbuilder",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "three": "^0.180.0"
+  },
+  "scripts": {
+    "check": "esbuild clearance.js --bundle --platform=node --outfile=clearance.cjs && node -r ./mock-canvas.cjs clearance.cjs",
+    "check:data": "python3 check_data.py",
+    "check:motion": "node verify.cjs",
+    "test": "npm run check:data && npm run check:motion && npm run check"
+  }
+}
